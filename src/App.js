@@ -108,9 +108,9 @@ const HeroSection = () => {
   const [shutterOpen, setShutterOpen] = useState(false);
 
   const heroImages = [
-    '/images/hero/1.jpg',
-    '/images/hero/2.jpg',
-    '/images/hero/3.jpg',
+    'https://res.cloudinary.com/dcevq942k/image/upload/v1767622341/1_zhjkul.jpg',
+    'https://res.cloudinary.com/dcevq942k/image/upload/v1767622341/2_o0ohot.jpg',
+    'https://res.cloudinary.com/dcevq942k/image/upload/v1767622329/3_mfm0nk.jpg',
   ];
 
   useEffect(() => {
@@ -270,40 +270,40 @@ const PortfolioSection = () => {
   const categories = ['all', 'Wedding', 'Portrait', 'Nature', 'Street', 'Events'];
 
   const portfolioImages = [
-    { id: 1, category: 'Wedding', url: '/images/portfolio/wedding/1.jpg', title: 'Engagement', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 2, category: 'Wedding', url: '/images/portfolio/wedding/2.jpg', title: 'Ring Ceremony', camera: 'Nikon Z50 • 70-200mm ' },
-    { id: 3, category: 'Wedding', url: '/images/portfolio/wedding/3.jpg', title: 'Haldi Night', camera: 'Nikon Z6 Mark II • 70-200mm ' },
-    { id: 4, category: 'Wedding', url: '/images/portfolio/wedding/4.jpg', title: 'Haldi', camera: 'Nikon Z50• 70-200mm ' },
-    { id: 5, category: 'Wedding', url: '/images/portfolio/wedding/5.jpg', title: 'Zindagi', camera: 'Nikon Z6 Mark II • 70-200mm' },
-    { id: 6, category: 'Wedding', url: '/images/portfolio/wedding/6.jpg', title: 'Wedding Moment', camera: 'Nikon Z50• 85mm' },
+    { id: 1, category: 'Wedding', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622513/1_wi9n0i.jpg', title: 'Engagement', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 2, category: 'Wedding', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622515/2_sgg20r.jpg', title: 'Ring Ceremony', camera: 'Nikon Z50 • 70-200mm ' },
+    { id: 3, category: 'Wedding', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622516/3_sro64w.jpg', title: 'Haldi Night', camera: 'Nikon Z6 Mark II • 70-200mm ' },
+    { id: 4, category: 'Wedding', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622549/4_o5sxxt.jpg', title: 'Haldi', camera: 'Nikon Z50• 70-200mm ' },
+    { id: 5, category: 'Wedding', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622517/5_gcykny.jpg', title: 'Zindagi', camera: 'Nikon Z6 Mark II • 70-200mm' },
+    { id: 6, category: 'Wedding', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767627629/6_pbtqdi.jpg', title: 'Wedding Moment', camera: 'Nikon Z50• 85mm' },
     
-    { id: 7, category: 'Portrait', url: '/images/portfolio/portrait/1.jpg', title: 'Baby', camera: 'Nikon Z6 Mark II • 70-200mm' },
-    { id: 8, category: 'Portrait', url: '/images/portfolio/portrait/2.jpg', title: 'Treaditional', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 9, category: 'Portrait', url: '/images/portfolio/portrait/3.jpg', title: 'Cute Smile', camera: 'Nikon Z50• 85mm' },
-    { id: 10, category: 'Portrait', url: '/images/portfolio/portrait/4.jpg', title: 'Marathi Look', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 11, category: 'Portrait', url: '/images/portfolio/portrait/5.jpg', title: 'Friendship', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 12, category: 'Portrait', url: '/images/portfolio/portrait/6.jpg', title: 'B&W', camera: 'Nikon Z6 Mark II • 18-50mm' },
+    { id: 7, category: 'Portrait', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622458/1_e8ps6k.jpg', title: 'Baby', camera: 'Nikon Z6 Mark II • 70-200mm' },
+    { id: 8, category: 'Portrait', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622482/2_pzx8jr.jpg', title: 'Treaditional', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 9, category: 'Portrait', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622488/3_fjdkts.jpg', title: 'Cute Smile', camera: 'Nikon Z50• 85mm' },
+    { id: 10, category: 'Portrait', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622493/4_dt1nmp.jpg', title: 'Marathi Look', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 11, category: 'Portrait', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622478/5_tte64i.jpg', title: 'Friendship', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 12, category: 'Portrait', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622480/6_umxvkf.jpg', title: 'B&W', camera: 'Nikon Z6 Mark II • 18-50mm' },
     
-    { id: 13, category: 'Nature', url: '/images/portfolio/nature/1.jpg', title: 'River View', camera: 'Nikon Z50• 70-200mm' },
-    { id: 14, category: 'Nature', url: '/images/portfolio/nature/2.jpg', title: 'Sea with Beuty', camera: 'Nikon Z50• 85mm' },
-    { id: 15, category: 'Nature', url: '/images/portfolio/nature/3.jpg', title: 'peace full Beach', camera: 'Nikon Z6 Mark II • 70-200mm' },
-    { id: 16, category: 'Nature', url: '/images/portfolio/nature/4.jpg', title: 'Misty Morning', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 17, category: 'Nature', url: '/images/portfolio/nature/5.jpg', title: 'Ash & Fire ', camera: 'Nikon Z6 Mark II • 18-50mm' },
-    { id: 18, category: 'Nature', url: '/images/portfolio/nature/6.jpg', title: 'Silent Evening', camera: 'Nikon Z50• 70-200mm' },
+    { id: 13, category: 'Nature', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622808/1_sttce4.jpg', title: 'River View', camera: 'Nikon Z50• 70-200mm' },
+    { id: 14, category: 'Nature', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622825/2_xvhnbb.jpg', title: 'Sea with Beuty', camera: 'Nikon Z50• 85mm' },
+    { id: 15, category: 'Nature', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622808/3_rjyamr.jpg', title: 'peace full Beach', camera: 'Nikon Z6 Mark II • 70-200mm' },
+    { id: 16, category: 'Nature', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622814/4_hgan9e.jpg', title: 'Misty Morning', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 17, category: 'Nature', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622814/5_lxsi8e.jpg', title: 'Ash & Fire ', camera: 'Nikon Z6 Mark II • 18-50mm' },
+    { id: 18, category: 'Nature', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622808/6_xgiryt.jpg', title: 'Silent Evening', camera: 'Nikon Z50• 70-200mm' },
     
-    { id: 19, category: 'Street', url: '/images/portfolio/street/1.jpg', title: 'Lovely Couple', camera: 'Nikon Z50• 70-200mm' },
-    { id: 20, category: 'Street', url: '/images/portfolio/street/2.jpg', title: 'Royal Rider', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 21, category: 'Street', url: '/images/portfolio/street/3.jpg', title: 'City', camera: 'Nikon Z50• 70-200mm' },
-    { id: 22, category: 'Street', url: '/images/portfolio/street/4.jpg', title: 'Style', camera: 'Nikon Z6 Mark II • 18-50mm' },
-    { id: 23, category: 'Street', url: '/images/portfolio/street/5.jpg', title: 'Unfilter Love ', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 24, category: 'Street', url: '/images/portfolio/street/6.jpg', title: 'Bappa', camera: 'Nikon Z6 Mark II • 18-50mm' },
+    { id: 19, category: 'Street', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622731/1_wz1l7s.jpg', title: 'Lovely Couple', camera: 'Nikon Z50• 70-200mm' },
+    { id: 20, category: 'Street', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622744/2_krtbry.jpg', title: 'Royal Rider', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 21, category: 'Street', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622764/3_apvknf.jpg', title: 'City', camera: 'Nikon Z50• 70-200mm' },
+    { id: 22, category: 'Street', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622746/4_eemqap.jpg', title: 'Style', camera: 'Nikon Z6 Mark II • 18-50mm' },
+    { id: 23, category: 'Street', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622747/5_rkq2ib.jpg', title: 'Unfilter Love ', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 24, category: 'Street', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622734/6_c6et60.jpg', title: 'Bappa', camera: 'Nikon Z6 Mark II • 18-50mm' },
     
-    { id: 25, category: 'Events', url: '/images/portfolio/events/1.jpg', title: 'Baby Shoot', camera: 'Nikon Z6 Mark II • 85mm' },
-    { id: 26, category: 'Events', url: '/images/portfolio/events/2.jpg', title: 'Celebration', camera: 'Nikon Z50• 18-50mm' },
-    { id: 27, category: 'Events', url: '/images/portfolio/events/3.jpg', title: 'Pary Nightt', camera: 'Nikon Z50• 18-50mm' },
-    { id: 28, category: 'Events', url: '/images/portfolio/events/4.jpg', title: 'Kahnna', camera: 'Nikon Z50• 70-200mm' },
-    { id: 29, category: 'Events', url: '/images/portfolio/events/5.jpg', title: 'Rakhumai', camera: 'Nikon Z6 Mark II • 70-200mm' },
-    { id: 30, category: 'Events', url: '/images/portfolio/events/6.jpg', title: 'Navari Look', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 25, category: 'Events', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622836/1_zy4la7.jpg', title: 'Baby Shoot', camera: 'Nikon Z6 Mark II • 85mm' },
+    { id: 26, category: 'Events', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622827/2_a3qu96.jpg', title: 'New Life',camera: 'Nikon Z50• 18-50mm' },
+    { id: 27, category: 'Events', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622832/3_oqo0zm.jpg', title: 'Party Night', camera: 'Nikon Z50• 18-50mm' },
+    { id: 28, category: 'Events', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622834/4_fbmqh1.jpg', title: 'Kahnna', camera: 'Nikon Z50• 70-200mm' },
+    { id: 29, category: 'Events', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622831/5_mnrmuh.jpg', title: 'Rakhumai', camera: 'Nikon Z6 Mark II • 70-200mm' },
+    { id: 30, category: 'Events', url: 'https://res.cloudinary.com/dcevq942k/image/upload/v1767622843/6_aqpqll.jpg', title: 'Navari Look', camera: 'Nikon Z6 Mark II • 85mm' },
      
   ];
   const filteredImages = selectedCategory === 'all' 
